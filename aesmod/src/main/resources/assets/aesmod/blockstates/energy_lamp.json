@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "aesmod:block/energy_lamp"
+    },
+    "lit=true": {
+      "model": "aesmod:block/energy_lamp_on"
+    }
+  }
+}

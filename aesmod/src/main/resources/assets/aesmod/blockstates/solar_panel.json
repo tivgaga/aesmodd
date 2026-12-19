@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "aesmod:block/solar_panel"
+    }
+  }
+}

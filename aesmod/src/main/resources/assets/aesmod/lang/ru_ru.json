@@ -1,0 +1,16 @@
+{
+  "itemGroup.aesmod": "АЭС мод",
+  "block.aesmod.solar_panel": "Солнечная панель",
+  "block.aesmod.energy_lamp": "Энергофонарь",
+  "block.aesmod.electric_furnace": "Электропечь",
+  "block.aesmod.battery_station": "Зарядная станция",
+  "item.aesmod.battery_small": "Малая батарея",
+  "item.aesmod.battery_medium": "Средняя батарея",
+  "item.aesmod.battery_large": "Большая батарея",
+  "item.aesmod.battery_huge": "Огромная батарея",
+  "tooltip.aesmod.charge": "Заряд: %s / %s FE",
+  "tooltip.aesmod.transfer": "Скорость зарядки: %s FE/т",
+  "tooltip.aesmod.solar_panel": "Вырабатывает %s FE/т при дневном свете",
+  "gui.aesmod.energy": "Энергия: %s / %s FE",
+  "gui.aesmod.no_battery": "Вставьте батарею"
+}

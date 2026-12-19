@@ -1,0 +1,16 @@
+{
+  "itemGroup.aesmod": "AES Mod",
+  "block.aesmod.solar_panel": "Solar Panel",
+  "block.aesmod.energy_lamp": "Energy Lamp",
+  "block.aesmod.electric_furnace": "Electric Furnace",
+  "block.aesmod.battery_station": "Battery Station",
+  "item.aesmod.battery_small": "Small Battery",
+  "item.aesmod.battery_medium": "Medium Battery",
+  "item.aesmod.battery_large": "Large Battery",
+  "item.aesmod.battery_huge": "Huge Battery",
+  "tooltip.aesmod.charge": "Charge: %s / %s FE",
+  "tooltip.aesmod.transfer": "Transfer rate: %s FE/t",
+  "tooltip.aesmod.solar_panel": "Generates %s FE/t in daylight",
+  "gui.aesmod.energy": "Energy: %s / %s FE",
+  "gui.aesmod.no_battery": "Insert a battery"
+}

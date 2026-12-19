@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "aesmod:solar_panel",
+    "aesmod:energy_lamp",
+    "aesmod:electric_furnace",
+    "aesmod:battery_station"
+  ]
+}
