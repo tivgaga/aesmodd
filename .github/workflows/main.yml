@@ -7,6 +7,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: aesmod
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -30,4 +33,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: aesmod-jar
-          path: build/libs/*.jar
+          path: aesmod/build/libs/*.jar
